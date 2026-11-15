@@ -1,28 +1,28 @@
 class Dimvexa < Formula
   desc "Unit conversion with exact factors and loud failures"
   homepage "https://github.com/welworx/dimvexa"
-  version "0.7.0"
+  version "0.10.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/welworx/dimvexa/releases/download/v0.7.0/dimvexa-0.7.0-aarch64-apple-darwin.tar.gz"
-      sha256 "d0011e901d8d76e5e58eb54a29a3f4d8c18ea8a77867a5aa0954d479de62c36e"
+      url "https://github.com/welworx/dimvexa/releases/download/v0.10.0/dimvexa-0.10.0-aarch64-apple-darwin.tar.gz"
+      sha256 "c4ef495b7509e4f3fee8fda823376f574a297276003eae2e61fc86a7f9132755"
     end
     on_intel do
-      url "https://github.com/welworx/dimvexa/releases/download/v0.7.0/dimvexa-0.7.0-x86_64-apple-darwin.tar.gz"
-      sha256 "f0a19b5a8f376d00e252a00fa931753cc35c0fd4097a124b473141ee25b342a2"
+      url "https://github.com/welworx/dimvexa/releases/download/v0.10.0/dimvexa-0.10.0-x86_64-apple-darwin.tar.gz"
+      sha256 "d9a24e16d62563fd9f0ed5ef9c4529e9b1cca7631e1592e36581f046003d4e90"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/welworx/dimvexa/releases/download/v0.7.0/dimvexa-0.7.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "9bb0ff9c429d6b6479eec38fe71000683f104d3fd589ceee8f993dbaeff18926"
+      url "https://github.com/welworx/dimvexa/releases/download/v0.10.0/dimvexa-0.10.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "af6e81b7f02b05da5f4bab415b0e57e858cc321a9f740f02778b28a41861c543"
     end
     on_intel do
-      url "https://github.com/welworx/dimvexa/releases/download/v0.7.0/dimvexa-0.7.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "f7b009af202722a7cec3b5454118e75c1bb34c39b4e839a575252bb611223616"
+      url "https://github.com/welworx/dimvexa/releases/download/v0.10.0/dimvexa-0.10.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "87b5dbb98d81380b2be64f726f04da8aa6c3ae591ea4568b5b22e4758a2a3609"
     end
   end
 
